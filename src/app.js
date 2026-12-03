@@ -18,6 +18,7 @@ app.use('/auth', rateLimit({ windowMs: 15 * 60 * 1000, limit: 20 }), authRouter)
 // GET / - Thông tin máy chủ & MSSV
 app.get('/', (req, res) => {
   res.json({
+    message: 'Notes API server is running',
     student_id: '2324802010368',
     host: os.hostname(),
     platform: os.platform(),
